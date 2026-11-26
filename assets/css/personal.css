@@ -417,6 +417,99 @@ h3 {
   text-underline-offset: 4px;
 }
 
+.expedition-content {
+  min-width: 0;
+}
+
+.field-figure {
+  margin: 0 0 26px;
+}
+
+.field-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 8.5;
+  object-fit: cover;
+  object-position: center 46%;
+  border: 1px solid rgba(23, 76, 58, 0.18);
+  border-radius: var(--radius);
+  box-shadow: 0 18px 52px rgba(23, 33, 29, 0.1);
+}
+
+.field-figure figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.expedition-lede {
+  margin-bottom: 24px;
+}
+
+.expedition-list {
+  border-top: 1px solid var(--line);
+}
+
+.expedition-record {
+  display: grid;
+  grid-template-columns: minmax(130px, 0.28fr) minmax(0, 1fr);
+  gap: 24px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.expedition-record .meta {
+  padding-top: 4px;
+  line-height: 1.25;
+}
+
+.expedition-record h3,
+.related-papers h3 {
+  color: var(--ink);
+  font-size: 1.08rem;
+  line-height: 1.28;
+}
+
+.expedition-record h3 a,
+.related-papers h3 a {
+  text-decoration-color: rgba(23, 76, 58, 0.24);
+}
+
+.citation-authors,
+.citation-journal {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 0.91rem;
+  line-height: 1.45;
+}
+
+.citation-journal {
+  margin-top: 2px;
+}
+
+.expedition-related {
+  margin-top: 30px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(238, 242, 237, 0.7);
+}
+
+.expedition-related > .meta {
+  margin-bottom: 18px;
+}
+
+.related-papers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.related-papers article + article {
+  padding-left: 22px;
+  border-left: 1px solid rgba(23, 76, 58, 0.16);
+}
+
 .footer {
   padding: 30px 0 48px;
   border-top: 1px solid var(--line);
@@ -450,7 +543,8 @@ h3 {
   .section-grid,
   .selected-work,
   .thread-papers,
-  .credential-list {
+  .credential-list,
+  .related-papers {
     grid-template-columns: 1fr;
   }
 
@@ -474,6 +568,17 @@ h3 {
 
   .publication {
     min-height: auto;
+  }
+
+  .expedition-record {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .related-papers article + article {
+    padding: 20px 0 0;
+    border-top: 1px solid rgba(23, 76, 58, 0.16);
+    border-left: 0;
   }
 }
 
